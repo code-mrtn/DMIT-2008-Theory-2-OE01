@@ -9,6 +9,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "unocss:build": "unocss \"src/**/*.{js,jsx,ts,tsx}\" --config unocss.config.js -o src/styles/unocss.css",
     "unocss:watch": "unocss \"src/**/*.{js,jsx,ts,tsx}\" --config unocss.config.js -w -o src/styles/unocss.css"
   },
@@ -20,14 +22,22 @@
     "react-icons": "5.7.0"
   },
   "devDependencies": {
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
     "@unocss/cli": "^66.13.0",
     "@unocss/postcss": "^66.13.0",
     "@unocss/preset-uno": "^66.13.0",
     "@unocss/reset": "^66.13.0",
     "@unocss/webpack": "^66.13.0",
+    "@vitejs/plugin-react": "^6.3.0",
     "concurrently": "^10.0.7",
+    "esbuild": "^0.28.2",
     "eslint": "^9.39.5",
     "eslint-config-next": "16.4.6",
-    "unocss": "^66.13.0"
+    "jsdom": "^31.0.1",
+    "msw": "^3.0.8",
+    "unocss": "^66.13.0",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }
