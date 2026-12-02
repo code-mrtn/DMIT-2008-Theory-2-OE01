@@ -45,15 +45,19 @@ export default function IntroCard({ intro }) {
                             <span className="sr-only">Easter egg button</span>
                         </Button>
                     </Tooltip>
-                    <a href={supportLink.url} rel="noreferrer" target="_blank"
-                    ><Image
-                            height={36}
-                            style={{ border: 0, height: 36 }}
-                            src={supportLink.imageSrc}
-                            alt={supportLink.imageAlt}
-                            width={127}
-                        /></a
-                    >
+                    {/* The original designer's Ko-fi badge was removed from profile.json,
+                        so only render the support link when one is provided. */}
+                    {supportLink && (
+                        <a href={supportLink.url} rel="noreferrer" target="_blank"
+                        ><Image
+                                height={36}
+                                style={{ border: 0, height: 36 }}
+                                src={supportLink.imageSrc}
+                                alt={supportLink.imageAlt}
+                                width={127}
+                            /></a
+                        >
+                    )}
                 </div>
             </div>
             <Image
